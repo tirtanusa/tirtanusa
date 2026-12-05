@@ -17,7 +17,7 @@ Based in Indonesia · Open to Remote & Relocation
 
 ### About Me
 
-- 💻 **Web & Backend** — Currently a Web Development Intern at **Aksesmu x MagangHub**, working with **Laravel, Go, and PostgreSQL** on cross-division analytics dashboards and activity tracking.
+- 💻 **Web & Backend** — Currently a Web Development Intern at **Aksesmu**, working with **Laravel, Go, and PostgreSQL** on cross-division analytics dashboards and activity tracking.
 - 🧠 **AI & NLP Research** — Research Assistant at **Universitas Ahmad Dahlan (UAD)**, developing an **IndoT5 Minang–Indonesia** translation & spellcheck web system (BLEU `74.23` · CHRF `88.06` · `96%` spellcheck accuracy).
 - 🎓 **Background** — Informatics graduate from UAD (`GPA 3.93`, thesis on **IndoBERT** classification), **Bangkit Academy** (Machine Learning) & **Dibimbing.id** (Fullstack Web) alumni.
 - 🧑‍🏫 **Community** — Former Lab Assistant who mentored **100+ students** across 5 courses and authored 2 NLP lab modules.
