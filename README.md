@@ -60,8 +60,8 @@ Based in Indonesia · Open to Remote & Relocation
 ### GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tirtanusa&show_icons=true&theme=tokyonight&hide_border=true" alt="Tirtanusa's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tirtanusa&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=tirtanusa&show_icons=true&theme=tokyonight&hide_border=true" alt="Tirtanusa's GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tirtanusa&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 ---
